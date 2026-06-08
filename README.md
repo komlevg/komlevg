@@ -38,12 +38,6 @@ I focus on:
 
 🏆 Maintained #1 position in a public algorithmic trading leaderboard for over one year through systematic strategy research and optimization.
 
-### Featured Repositories
-
-* quant-research
-* backtesting-engine
-* passivbot-research
-* sql-market-analysis
 
 ### Contact
 
@@ -51,6 +45,14 @@ I focus on:
 
 
 <!--
+
+### Featured Repositories
+
+* quant-research
+* backtesting-engine
+* passivbot-research
+* sql-market-analysis
+
 **komlevg/komlevg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
