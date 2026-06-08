@@ -1,4 +1,54 @@
-## Hi there 👋
+# Hi, I'm Evgeny 👋
+
+## Quantitative Trading & Python Development
+
+I focus on:
+
+* Algorithmic Trading
+* Quantitative Research
+* Strategy Optimization
+* Market Analysis
+* Backtesting
+* Python Development
+
+### Current Projects
+
+* Trading strategy research
+* Backtesting and performance evaluation
+* Market behavior analysis
+* Trading data pipelines
+
+### Technical Skills
+
+**Programming**
+
+* Python
+* SQL
+* JavaScript
+
+**Data & Research**
+
+* pandas
+* PostgreSQL
+* Backtesting
+* Performance Analysis
+* Hypothesis Testing
+
+### Highlight
+
+🏆 Maintained #1 position in a public algorithmic trading leaderboard for over one year through systematic strategy research and optimization.
+
+### Featured Repositories
+
+* quant-research
+* backtesting-engine
+* passivbot-research
+* sql-market-analysis
+
+### Contact
+
+* Email: [komlev3@gmail.com](mailto:komlev3@gmail.com)
+
 
 <!--
 **komlevg/komlevg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
