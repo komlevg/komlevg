@@ -1,6 +1,6 @@
 # Hi, I'm Evgeny 👋
 
-## Quantitative Trading & Python Development
+## Python Development & Quantitative Trading 
 
 I focus on:
 
